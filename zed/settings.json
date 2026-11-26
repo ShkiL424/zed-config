@@ -29,6 +29,11 @@
     },
   },
   "agent": {
+    "commit_message_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6.2-sol",
+      "enable_thinking": false
+    },
     "notify_when_agent_waiting": "primary_screen",
     "play_sound_when_agent_done": "when_hidden",
     "threads_sidebar": {
@@ -38,6 +43,7 @@
     "dock": "right",
     "default_width": 680
   },
+
   "vim_mode": false,
   "ui_font_weight": 300,
   "buffer_font_weight": 300,
@@ -75,6 +81,8 @@
   "use_system_window_tabs": false,
 
   "title_bar": {
+    "show_branch_status_icon": true,
+    "show": "always",
     "show_menus": false,
     "show_sign_in": false,
     "show_onboarding_banner": true,
@@ -136,7 +144,7 @@
       },
       "default_config_options": {
         "effort": "medium",
-        "model": "opus",
+        "model": "claude-opus-5",
         "mode": "auto"
       },
       "type": "registry"
