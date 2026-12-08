@@ -18,7 +18,7 @@
   "edit_predictions": {
     "provider": "none"
   },
-  "diff_view_style": "split",
+  "diff_view_style": "unified",
   "context_servers": {
     // API key is read from the CONTEXT7_API_KEY environment variable
     // (see README); never put it in this file, it is tracked in git.
@@ -166,8 +166,12 @@
   },
 
   "git": {
+    "date_format": "locale",
     "inline_blame": {
-      "enabled": false,
+      "enabled": true,
+      "location": "status_bar",
+      "delay_ms": 0,
+      "show_commit_summary": true,
     },
   },
 
